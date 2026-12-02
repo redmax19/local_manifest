@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github-public" fetch="https://github.com" />
+  <project remote="github-public" name="LineageOS/android_device_xiaomi_lancelot" path="device/xiaomi/lancelot" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="LineageOS/android_device_xiaomi_mt6768-common" path="device/xiaomi/mt6768-common" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="LineageOS/android_kernel_xiaomi_mt6768" path="kernel/xiaomi/mt6768" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="TheMuppets/proprietary_vendor_xiaomi_lancelot" path="vendor/xiaomi/lancelot" revision="lineage-24.0" clone-depth="1" />
+  <project remote="github-public" name="TheMuppets/proprietary_vendor_xiaomi_mt6768-common" path="vendor/xiaomi/mt6768-common" revision="lineage-24.0" clone-depth="1" />
+</manifest>
