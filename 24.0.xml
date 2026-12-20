@@ -3,7 +3,7 @@
 <manifest>
   <remote name="github-public" fetch="https://github.com" />
   <project remote="github-public" name="LineageOS/android_device_motorola_guamp" path="device/motorola/guamp" revision="lineage-24.0" />
-  <project remote="github-public" name="LineageOS/android_device_motorola_sm6225-common" path="device/motorola/sm6225-common" revision="lineage-24.0" />
+  <project remote="github-public" name="ZetLink/device_motorola_sm6225-common" path="device/motorola/sm6225-common" revision="lineage-24.0" />
   <project remote="github-public" name="TheMuppets/proprietary_vendor_motorola_sm6225-common" path="vendor/motorola/sm6225-common" revision="lineage-24.0" />
   <project remote="github-public" name="TheMuppets/proprietary_vendor_motorola_guamp" path="vendor/motorola/guamp" revision="lineage-24.0" />
   <project remote="github-public" name="LineageOS/android_kernel_motorola_sm6225" path="kernel/motorola/sm6225" revision="lineage-24.0" />
